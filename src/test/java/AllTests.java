@@ -20,4 +20,5 @@ import org.junit.runners.Suite;
         GetOrderTrackParamTest.class
 })
 public class AllTests {
+
 }
